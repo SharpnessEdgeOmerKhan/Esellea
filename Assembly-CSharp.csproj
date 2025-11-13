@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{CEFF1522-7A43-C8B3-E1F4-6BF67A764FE3}</ProjectGuid>
+    <ProjectGuid>{E6F6347D-A35F-26FF-F78A-BC6598F255EB}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -63,6 +63,7 @@
     <Compile Include="Assets\sprites\dungeon\TileDungeon\Scripts\TileSpawnerExtended.cs" />
     <Compile Include="Assets\sprites\dungeon\TileDungeon\Scripts\KeySystem\DoorScript.cs" />
     <Compile Include="Assets\sprites\dungeon\TileDungeon\Scripts\WallPicker.cs" />
+    <Compile Include="Assets\sprites\FPS\FirstPersonController\FirstPersonController.cs" />
     <Compile Include="Assets\sprites\dungeon\TileDungeon\Scripts\Node.cs" />
     <Compile Include="Assets\sprites\dungeon\TileDungeon\Scripts\SimpleCameraController.cs" />
     <Compile Include="Assets\sprites\dungeon\TileDungeon\Scripts\MazeGeneratorExtended.cs" />
